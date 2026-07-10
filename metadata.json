@@ -1,0 +1,6 @@
+{
+  "name": "SaaS Facturation",
+  "description": "Logiciel SaaS de création de factures normalisées et de quittances conformes aux normes internationales, avec synchronisation Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
